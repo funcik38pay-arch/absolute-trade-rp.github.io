@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Торговая площадка ABS RP</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <nav class="main-nav">
+        <div class="nav-left">
+            <a href="index.html" class="logo">ABSOLUTE RP TRADE</a>
+            <a href="#" id="home-link">Главная</a>
+            <a href="#" id="create-listing-link">Создать объявление</a>
+        </div>
+        <div class="nav-right">
+            <div class="search-container">
+                <input type="text" id="search-bar" class="search-bar" placeholder="Поиск...">
+                <button class="search-button" id="search-button">Поиск</button>
+            </div>
+            
+            <div class="user-info" id="user-info" style="display: none;">
+                <span id="username-display" class="username-display"></span>
+                <div class="user-avatar" id="user-avatar-display">
+                    <div class="user-avatar-img" id="user-avatar-img">U</div>
+                </div>
+            </div>
+            <div id="auth-links" class="auth-links">
+                <a href="#" id="login-link">Войти</a>
+                <a href="#" id="register-link">Регистрация</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="server-select-container">
+            <button class="server-select-button" id="server-select-button">Сервер: Platinum</button>
+            <div class="server-dropdown" id="server-dropdown">
+                <a href="#" data-server="Platinum">Platinum</a>
+                <a href="#" data-server="Titanium">Titanium</a>
+                <a href="#" data-server="Chromium">Chromium</a>
+                <a href="#" data-server="Aurum">Aurum</a>
+                <a href="#" data-server="Lithium">Lithium</a>
+                <a href="#" data-server="DM">DM</a>
+            </div>
+        </div>
+
+        <div class="filter-buttons">
+            <button data-category="all" class="active">Все</button>
+            <button data-category="дом">Дома</button>
+            <button data-category="бизнес">Бизнесы</button>
+            <button data-category="транспорт">Транспорт</button>
+            <button data-category="номер телефона">Номера</button>
+            <button data-category="другое">Другое</button>
+        </div>
+
+        <div id="listings" class="listings-grid">
+            <!-- Объявления будут загружены через JS -->
+        </div>
+
+        <div class="pagination">
+            <button id="prev-page" disabled>Назад</button>
+            <span id="page-info">Страница 1</span>
+            <button id="next-page">Вперед</button>
+        </div>
+    </div>
+
+    <!-- Модальные окна -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="auth-content"></div>
+        </div>
+    </div>
+
+    <div id="create-listing-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <h2>Создать объявление</h2>
+            <form id="create-listing-form">
+                <div class="form-group">
+                    <label for="listing-title">Название:</label>
+                    <input type="text" id="listing-title" required>
+                </div>
+                <div class="form-group">
+                    <label for="listing-category">Категория:</label>
+                    <select id="listing-category" required>
+                        <option value="">Выберите категорию</option>
+                        <option value="дом">Дом</option>
+                        <option value="бизнес">Бизнес</option>
+                        <option value="транспорт">Транспорт</option>
+                        <option value="номер телефона">Номер телефона</option>
+                        <option value="другое">Другое</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="listing-price">Цена:</label>
+                    <input type="text" id="listing-price" placeholder="Например: 1кк">
+                </div>
+                <div class="form-group">
+                    <label for="listing-description">Описание:</label>
+                    <textarea id="listing-description" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit">Создать</button>
+                    <button type="button" class="cancel-btn">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 ABSOLUTE RP TRADE</p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

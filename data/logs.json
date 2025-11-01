@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1761569555423",
+    "action": "user_login",
+    "userId": "7",
+    "details": {
+      "username": "Май_От"
+    },
+    "timestamp": "2025-10-27T12:52:35.423Z"
+  },
+  {
+    "id": "1761569583924",
+    "action": "listing_created",
+    "userId": "7",
+    "details": {
+      "listingId": "mh951q24z3vhlrnyu9",
+      "title": "344343",
+      "category": "другое"
+    },
+    "timestamp": "2025-10-27T12:53:03.924Z"
+  },
+  {
+    "id": "1761569765565",
+    "action": "rating_given",
+    "userId": "7",
+    "details": {
+      "targetUserId": "2",
+      "rating": 5,
+      "comment": ""
+    },
+    "timestamp": "2025-10-27T12:56:05.565Z"
+  },
+  {
+    "id": "1761574156388",
+    "action": "user_login",
+    "userId": "3",
+    "details": {
+      "username": "admin"
+    },
+    "timestamp": "2025-10-27T14:09:16.388Z"
+  },
+  {
+    "id": "1761575648605",
+    "action": "role_assigned",
+    "userId": "3",
+    "details": {
+      "targetUserId": "7",
+      "targetUsername": "Май_От",
+      "oldRole": "user",
+      "newRole": "admin"
+    },
+    "timestamp": "2025-10-27T14:34:08.605Z"
+  },
+  {
+    "id": "1761575658781",
+    "action": "role_assigned",
+    "userId": "3",
+    "details": {
+      "targetUserId": "7",
+      "targetUsername": "Май_От",
+      "oldRole": "admin",
+      "newRole": "founder"
+    },
+    "timestamp": "2025-10-27T14:34:18.781Z"
+  }
+]

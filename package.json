@@ -1,0 +1,17 @@
+{
+  "name": "absolute-rp-trade",
+  "version": "1.0.0",
+  "description": "Торговая площадка для Absolute RP",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "reset": "node reset.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": ["trade", "gta", "rp"],
+  "author": "Your Name",
+  "license": "MIT"
+}

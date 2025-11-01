@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Absolute RP Trade - Главная</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="Absolute RP Trade">
+            <span>Absolute RP</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="https://gta-samp.ru">Главный сайт</a></li>
+                <li><a href="https://forum.gta-samp.ru/index.php">Форум</a></li>
+                <li><a href="trade.html">Торговая площадка</a></li>
+                <li><a href="#" id="profile-link">Профиль</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="title">ABSOLUTE RP TRADE</h1>
+
+            <div class="main-content">
+                <div class="left-section">
+                    <div class="women-button-container">
+                        <div class="image-with-overlay">
+                            <img src="img/women.png" alt="Character 1" class="women-image">
+                            <div class="overlay"></div>
+                        </div>
+                        <a href="trade.html" class="sell-button">Начать продавать</a>
+                    </div>
+
+                    <div class="left-section-social-links">
+                        <a href="https://vk.com/kabanenko1" target="_blank"><img src="img/vk.png" alt="VK"></a>
+                        <a href="https://t.me/kabanenko1" target="_blank"><img src="img/tg.png" alt="Telegram"></a>
+                        <a href="https://vk.com/kabanenko1" target="_blank"><img src="img/podd.png" alt="Support"></a>
+                    </div>
+                </div>
+
+                <div class="right-section">
+                    <img src="img/pendosi.png" alt="Character 2" class="pendosi-image">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 ABSOLUTE RP TRADE. Все права защищены.</p>
+            <div class="footer-social">
+                <a href="https://vk.com/kabanenko1" target="_blank">VK</a>
+                <a href="https://t.me/kabanenko1" target="_blank">Telegram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div id="auth-content">
+                <!-- Контент будет загружен через JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/utils.js"></script>
+</body>
+</html>
